@@ -1,0 +1,33 @@
+from mysql_utils.populate.populate_census_years import populate_census_years
+from mysql_utils.populate.populate_region import populate_regions
+from mysql_utils.populate.populate_state import populate_states
+from mysql_utils.populate.populate_academic_organizations import populate_seed_academic_organizations
+from mysql_utils.populate.populate_cine_general_area import populate_cine_general_areas
+from populate_academic_degree import populate_seed_academic_degrees
+from populate_teaching_modality import populate_seed_teaching_modalities
+from populate_ies import populate_ies
+from populate_course import populate_course
+from populate_cities import populate_cities
+from populate_course_facts import populate_course_facts
+from populate_education_system import populate_seed_education_system
+
+main_path_csv = r'/microdados'
+ies_name_filter = 'IES'
+curso_name_filter = 'CURSO'
+
+populate_census_years(folder_path=main_path_csv, name_filter=curso_name_filter)
+populate_seed_education_system()
+populate_seed_academic_organizations()
+populate_seed_teaching_modalities()
+populate_cine_general_areas(folder_path=main_path_csv, name_filter=curso_name_filter)
+populate_seed_academic_degrees()
+
+populate_regions(folder_path=main_path_csv, name_filter=curso_name_filter)
+populate_states(folder_path=main_path_csv, name_filter=curso_name_filter)
+populate_cities(folder_path=main_path_csv, name_filter=curso_name_filter)
+
+
+populate_ies(folder_path=main_path_csv, name_filter=ies_name_filter)
+populate_course(folder_path=main_path_csv, name_filter=curso_name_filter)
+
+populate_course_facts(folder_path=main_path_csv, name_filter=curso_name_filter)

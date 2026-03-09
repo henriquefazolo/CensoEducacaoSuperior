@@ -1,0 +1,4 @@
+/.venv/
+/.microdados/
+/.keys/
+database.db
