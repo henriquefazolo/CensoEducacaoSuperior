@@ -1,0 +1,9 @@
+
+1 - TRAZER ENGINE PARA FORA DO CODIGO
+
+sql_utils/sql_engine_config.py
+
+2 - ATUALIZAR O SIDEBAR/GETS
+
+3 - ATUALIZAR O CHARTS
+

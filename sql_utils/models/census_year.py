@@ -3,7 +3,6 @@ from sqlalchemy.orm import declarative_base
 from .base import Base
 
 
-
 class CensusYear(Base):
     """
     Temporal dimension representing the Census reference year.
